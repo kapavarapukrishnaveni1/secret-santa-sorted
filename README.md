@@ -26,3 +26,6 @@ A constraint-safe Secret Santa pairing app with AI-powered gift suggestions, bui
 
 ## Note on Security
 API keys are never hardcoded or committed to this repository.
+
+## AI Coding Tools Used
+- **Gemini:** Used for brainstorming, code assistance, and debugging during development.
